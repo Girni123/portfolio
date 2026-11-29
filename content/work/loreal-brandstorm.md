@@ -17,8 +17,7 @@ framer_url: https://girnstein-david.framer.website/work/loreal-brandstorm
 
 See more
 
-::youtube wsJ1i4_0k1A
-
+::youtube wsJ1i4_0k1A | Vorschaubild zum Video L’Oréal Brandstorm: Präsentation eines KI-gestützten Hairdresser’s Dashboards
 ![Key Visual L'Oréal Brandstorm 2024: Reinvent the Future of Professional Beauty](01.jpg)
 ![Drehteam mit Kamera auf Stativ beim L'Oréal-Brandstorm-Dreh](02.jpg)
 ![Videostill: Präsentation des Hairdresser's Dashboard](03.jpg)

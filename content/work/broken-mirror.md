@@ -32,8 +32,7 @@ Als würde das Fleisch durch die Bänder eingeschnitten und überquellen. Eine A
 Die Kollektion interpretiert Balenciagas Vermächtnis neu – weg vom Zwang, hin zu Identität. Jedes Outfit erzählt eine eigene Geschichte über das, was wir sehen – und das, was wir nicht zeigen.  
 Die Kollektion entstand für einen Wettbewerb von Balenciaga selbst, wo die Designerin im Cristóbal Balenciaga ihre Ideen drapiert hat.
 
-::youtube 0pnVEQjRZIU
-
+::youtube 0pnVEQjRZIU | Vorschaubild zum Kurzfilm Broken Mirror: Schwarz-Weiß-Porträt einer jungen Frau
 ![Ausstellung der Kollektion Broken Mirror im Cristóbal-Balenciaga-Museum in Spanien](01.jpg)
 
 ::label Das Shooting

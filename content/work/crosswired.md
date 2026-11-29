@@ -38,8 +38,7 @@ Die größte Herausforderung war die Koordination der enormen Komplexität. Als 
 
 **Marketing & Medien:** Konzeption und Produktion sämtlicher Werbemittel, Social-Media-Kampagnen und Leinwand-Inhalte der Show.
 
-::youtube dP7vFhMxZFA
-
+::youtube dP7vFhMxZFA | Vorschaubild zum Video der Crosswired Fashionshow im Bootshaus Köln, produziert von David Girnstein
 ![Alle Outfits der Crosswired-Show nebeneinander auf dem Laufsteg](01.jpg)
 
 ::label Konzept & Besonderheiten

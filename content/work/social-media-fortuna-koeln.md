@@ -27,8 +27,7 @@ Ob als klassischer Spiel-Zusammenschnitt, Instagram-Clip oder längeres Intervie
 
 Neben tagesaktuellen Inhalten haben wir auch eigene Konzepte eingebracht, wie z. B. ein neuen Video-Podcast mit einem bekannten Fan-Gesicht der Fortuna-Community.
 
-::youtube WnqwVQ3abZ4
-
+::youtube WnqwVQ3abZ4 | Vorschaubild zum Video-Podcast für Fortuna Köln: Gast im Interview
 ::label Meine Rolle
 
 ## Am Spielfeld. Hinter der Kamera. Im Geschehen.

@@ -61,7 +61,7 @@ Normales Markdown (`**fett**`, `_kursiv_`, `[Link](url)`, `## Überschrift`, Lis
 | `::label Gamification` | kleines Label mit grünem Punkt |
 | `> Großer Text` | großer Einleitungstext |
 | `::button [Text](https://...)` | Button |
-| `::youtube VIDEO-ID` | YouTube-Video, lädt erst nach Klick (Datenschutz). Vorschaubild in `assets/video/<ID>.jpg` |
+| `::youtube VIDEO-ID \| Alt-Text` | YouTube-Video, lädt erst nach Klick (Datenschutz). Vorschaubild in `assets/video/<ID>.jpg`, Alt-Text optional |
 | Bilder direkt untereinander | werden als Galerie nebeneinander gezeigt |
 | `::section Titel \| 01` | Abschnittsüberschrift mit Nummer |
 | `::projects featured` | Projektkarten (`all`, `featured`, `highlight`, `tech`, `creative`) |
