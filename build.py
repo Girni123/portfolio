@@ -302,10 +302,11 @@ def directive(s, ctx):
             return ''
         return button(m.group(1), resolve(m.group(2), ctx.base))
     if name == 'youtube':
-        vid = esc(arg.split()[0])
+        vid_raw, _, yt_alt = arg.partition('|')
+        vid = esc(vid_raw.split()[0])
         return (f'<div class="video reveal" data-yt="{vid}">'
                 f'<button type="button" class="video__play" aria-label="Video abspielen (lädt YouTube)">'
-                + img_tag(f'/assets/video/{vid}.jpg', '', sizes='content') +
+                + img_tag(f'/assets/video/{vid}.jpg', yt_alt.strip(), sizes='content') +
                 f'<span class="video__icon" aria-hidden="true"></span>'
                 f'<span class="video__note">Mit Klick wird das Video von YouTube geladen.</span></button></div>')
     if name == 'section':

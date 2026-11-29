@@ -22,8 +22,7 @@ framer_url: https://girnstein-david.framer.website/work/digital-fashionshow
 
 Die Show experimentiert mit der Frage, wie Mode im digitalen Raum funktioniert – losgelöst vom physischen Körper, aber mit genauso viel Ausdruck. Jedes der vier Outfits wurde in **Clo3D** entwickelt, animiert und anschließend in einem von mir gestalteten, brutalistisch inspirierten Runway in **Cinema 4D** zum Leben erweckt. Glas, Beton, Neonlicht – das Setting ist bewusst überhöht, fast surreal.
 
-::youtube Rguwh3bZrN4
-
+::youtube Rguwh3bZrN4 | Vorschaubild zum Video der Digital Fashionshow von David Girnstein
 ::label Umsetzung & Ästhetik
 
 ## Brutalistische Umgebung

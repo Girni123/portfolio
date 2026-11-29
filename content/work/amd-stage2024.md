@@ -25,8 +25,7 @@ Nach dem ersten Kontakt mit der AMD ging alles ziemlich schnell: Kaum ausgesproc
 
 Vor Ort geht es natürlich direkt weiter. Wer filmt wo, aus welcher Perspektive, etc. damit am Ende auch alles im Kasten ist. Dafür hatte ich schnell einen Plan gemacht.
 
-::youtube uXohCxKW0Nk
-
+::youtube uXohCxKW0Nk | Vorschaubild zum Video AMD Stage 2024: zwei Models in experimentellem Styling
 ::label Problem
 
 Wenig Platz, viele Leute und mittendrin müssen Kameras platziert werden. Termine, Absprachen und immer mal wieder eine fixe Änderung, und einer muss den Überblick behalten.

@@ -28,8 +28,7 @@ Ich übernahm die gesamte Organisation des Medienprojekts – von der ersten Abs
 
 Zusammen mit meinem Team haben wir 3 Tage zusammen mit in dem Camp verbracht und alles an Material mitgenommen, das wir in der Zeit und beim Abschlusskonzert sammeln konnten.
 
-::youtube Ybg6FXE91jg
-
+::youtube Ybg6FXE91jg | Vorschaubild zum Video der Morgenland Akademie: Teilnehmerin im Interview
 ::label Begegnung dokumentieren
 
 ## Mehr als ein Musikcamp – ein Ort der Verbindung
